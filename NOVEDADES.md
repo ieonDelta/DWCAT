@@ -2,6 +2,15 @@
 
 DWCAT avisa sola cuando hay una versión nueva. También puedes bajarla desde [Descargas](https://github.com/ieonDelta/DWCAT/releases).
 
+## v1.7.3 · 2026-12-31
+
+### Más ligera en equipos modestos
+- **Mover la ventana:** mientras la arrastras, la app se congela en una foto y pausa la imagen del video. Al soltarla, todo vuelve. Así no tiene que redibujar cada control en el camino.
+- **Dos pantallas con distinta escala:** la app se ajusta al soltar la ventana y no en medio del movimiento.
+- **Mover imágenes en el reproductor:** ya no rehace el cuadro en cada paso. La imagen se mueve como una foto y el resultado final aparece al soltarla.
+- **Procesador:** la vista previa y las copias ligeras tienen un tope de núcleos, para que tu equipo siga respondiendo. Exportar usa todos.
+- **Informe de rendimiento:** en Ajustes puedes copiarlo para contarnos si algo va lento.
+
 ## v1.7.2 · 2026-12-31
 
 ### Acercar y alejar el reproductor
