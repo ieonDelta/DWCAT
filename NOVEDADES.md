@@ -2,6 +2,11 @@
 
 DWCAT avisa sola cuando hay una versión nueva. También puedes bajarla desde [Descargas](https://github.com/ieonDelta/DWCAT/releases).
 
+## v1.7.1 · 2026-12-31
+
+### Correcciones
+- **La ventana se movía pesada**, sobre todo en el Editor, y seguía moviéndose después de soltarla. Ahora sigue al ratón en cualquier pestaña.
+
 ## v1.7.0 · 2026-12-31
 
 ### Máscaras y subtítulos
