@@ -53,6 +53,9 @@ Con **Convertir sin preguntar** encendido, usa siempre el formato de **Convertir
 - Haz clic en un texto o una imagen para elegirlo, arrástralo para moverlo y tira de las esquinas para cambiar su tamaño. Con el **círculo ámbar** lo giras.
 - Para recortar, pulsa **Recortar en el reproductor**, mueve los bordes y confirma con **Enter**.
 - Puedes verlo en pantalla completa o en una ventana aparte para una segunda pantalla.
+- **Acercar o alejar la vista:** Ctrl y la rueda del ratón, las teclas **+** y **−**, o las lupas de abajo. No cambia el video ni lo que exportas.
+- **Fuera del video:** al alejar, se ve apagado lo que queda fuera del borde punteado. Ahí puedes dejar una imagen y animarla para que entre.
+- **Moverte por la vista:** arrastra con el botón del medio, o mantén **Espacio** y arrastra. Con **0**, o un clic en el porcentaje, vuelves al tamaño normal.
 
 ### Pestaña Clip
 
@@ -169,6 +172,8 @@ Abre el **candado** y arrastra cada sección por su barra. Al cerrarlo no se mue
 | Tecla | Acción |
 |---|---|
 | Espacio | Reproducir o pausar |
+| + / − / 0 | Acercar, alejar o ajustar la vista del reproductor |
+| Espacio y arrastrar | Mover la vista del reproductor |
 | S / Mayús+S | Dividir lo elegido / todas las pistas |
 | K o F6 | Poner o quitar un fotograma clave |
 | F5 / Mayús + F5 | El dibujo dura un cuadro más / menos |

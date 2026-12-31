@@ -2,6 +2,14 @@
 
 DWCAT avisa sola cuando hay una versión nueva. También puedes bajarla desde [Descargas](https://github.com/ieonDelta/DWCAT/releases).
 
+## v1.7.2 · 2026-12-31
+
+### Acercar y alejar el reproductor
+- **Acercar:** Ctrl y la rueda del ratón, la tecla **+** o el botón de la lupa, para trabajar los detalles.
+- **Alejar:** con la tecla **−** ves también lo que está fuera del video. Así puedes poner ahí una imagen y animarla para que entre.
+- **Moverte por la imagen:** arrastra con el botón del medio, o mantén Espacio y arrastra. La tecla **0** vuelve a mostrar el video completo.
+- Es solo la vista: el video conserva su tamaño y se exporta igual.
+
 ## v1.7.1 · 2026-12-31
 
 ### Correcciones
