@@ -126,6 +126,10 @@ Si aparece **Sin sesión**, inicia sesión en el sitio y vuelve a exportar el ar
 
 Puedes apagar los avisos que aparecen al pasar el ratón.
 
+### Licencias
+
+Muestra los proyectos de otras personas que usa DWCAT y las condiciones de cada uno. También están en [Licencias de terceros](LICENCIAS.md).
+
 ## Si algo falla
 
 - **Una descarga da error:** abre **Detalles**, abajo, para ver el motivo.

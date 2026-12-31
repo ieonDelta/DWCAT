@@ -2,6 +2,12 @@
 
 DWCAT avisa sola cuando hay una versión nueva. También puedes bajarla desde [Descargas](https://github.com/ieonDelta/DWCAT/releases).
 
+## v1.6.2 · 2026-12-30
+
+### Cambios
+- **Licencias:** Ajustes muestra los proyectos de otras personas que usa DWCAT y las condiciones de cada uno.
+- Mejoras internas en la forma de empaquetar la aplicación.
+
 ## v1.6.1 · 2026-12-30
 
 ### Sonido

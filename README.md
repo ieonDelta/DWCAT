@@ -43,4 +43,4 @@ Cuéntalo en [Issues](https://github.com/ieonDelta/DWCAT/issues). Si algo falló
 
 Descarga solo contenido propio o que tengas permiso para guardar, y respeta las condiciones de cada sitio.
 
-DWCAT © 2026 ieonDelta. Todos los derechos reservados. Queda prohibida la redistribución o modificación no autorizada de este ejecutable. DWCAT incluye componentes de terceros, como FFmpeg y yt-dlp, que conservan sus propias licencias.
+DWCAT © 2026 ieonDelta. Todos los derechos reservados. Queda prohibida la redistribución o modificación no autorizada de este ejecutable. DWCAT incluye componentes de terceros, como FFmpeg y yt-dlp, que conservan [sus propias licencias](LICENCIAS.md).
