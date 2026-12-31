@@ -1,0 +1,78 @@
+# Novedades de DWCAT
+
+DWCAT avisa sola cuando hay una versión nueva. También puedes bajarla desde [Descargas](https://github.com/ieonDelta/DWCAT/releases).
+
+## v1.6.1 · 2026-12-30
+
+### Sonido
+- **Efectos listos:** Voz clara, Locutor, Teléfono, Más graves, Ardilla y Monstruo.
+- **A mano:** tono de voz, graves, medios, agudos y compresor.
+- **Eco y lugar:** Eco, Sala y Estadio.
+- **Autotune** con tres estilos (Natural, Marcado y Robot). Puede detectar sola la escala. Es para una sola voz, sin música debajo.
+
+### Editor
+- **Edita sobre el reproductor:** haz clic en un texto o una imagen para elegirlo, arrástralo, cambia su tamaño desde las esquinas y recorta moviendo los bordes.
+- **Mueve las secciones:** abre el candado y ordena el editor a tu gusto.
+- **Reproductor en ventana aparte** con el diseño de la app. El espacio que deja libre ahora se aprovecha.
+- **Tus propias tipografías:** agrega archivos `.ttf`, `.otf`, `.ttc` o el `.zip` tal como se descarga.
+- **Explicaciones** al dejar el ratón sobre cada control. Se pueden desactivar en Ajustes.
+
+### Correcciones
+- **Quitar ruido** atrasaba el sonido 25 milésimas de segundo.
+
+## v1.6.0 · 2026-12-30
+
+### Editor de video nuevo
+- **Varias pistas** de video, audio y texto. Arrástralas para decidir qué se ve encima.
+- **Clips que no se pisan:** corta, mueve, oculta o elimina partes, y agrega escenas de otros videos.
+- **Vista previa en vivo**, en pantalla completa o en una ventana aparte para una segunda pantalla.
+- **Explorador de carpetas** para arrastrar archivos a la línea de tiempo.
+- **Textos** con cualquier fuente instalada y 8 estilos listos.
+- **Fundidos, transiciones y animaciones.**
+- **Color:** brillo, contraste, saturación, calidez y filtros listos.
+- **Quitar el fondo** verde o de cualquier color parejo. Los PNG transparentes se reconocen solos.
+- **Sonido:** volumen por pista, bajar la música cuando alguien habla, quitar ruido e igualar volumen.
+- **Formatos** 16:9, 9:16, 1:1 y 4:5, y recorte de encuadre.
+- **Proyectos:** guárdalos para seguir después. Si la app se cierra de golpe, te ofrece recuperar lo que hacías.
+
+### Cambios respecto al editor anterior
+- Velocidad, giro y volumen ahora están en la pestaña **Clip**. Si no eliges ningún clip, se aplican a todo.
+- Ya no está la opción de copiar el audio original sin comprimir, porque ahora se mezclan varias pistas.
+
+## v1.5.2 · 2026-12-30
+
+### Novedades
+- **Reddit y X:** ahora se descargan fotos, galerías, GIF y videos. La app lee el post y te dice qué contiene.
+- **Reddit:** funcionan los enlaces de compartir y los de comentarios. Los posts necesitan tus cookies en Ajustes.
+- Puedes pegar texto con numeración o notas: la app saca los enlaces sola.
+- Ajustes avisa si el archivo de cookies no tiene una sesión iniciada.
+
+### Correcciones
+- Elegir Fotos ya no salta a Video.
+- Los enlaces de X que terminan en /video/1 funcionan aunque el post sea un GIF.
+
+## v1.5.1 · 2026-12-29
+
+### Correcciones
+- La ruedita del ratón ahora desplaza bien Ajustes, el Editor y las listas, también con el cursor sobre la barra lateral y con ruedas de alta precisión.
+- Girar la ruedita sobre el control de Compresión (CRF) ya no cambia su valor por accidente.
+
+## v1.5.0 · 2026-12-29
+
+### Novedades
+- **Aspecto nuevo**, con menú lateral.
+- **Convertir en lote:** arrastra varios videos o una carpeta y se convierten solos.
+- **Editor de video:** vista previa con sonido, línea de tiempo y varios cortes, unidos o por separado.
+- **Reddit:** los enlaces `v.redd.it` funcionan directo. Los de posts necesitan cargar tus cookies en Ajustes.
+- El formato elegido (por ejemplo, MP3) se mantiene al cambiar de enlace.
+
+### Correcciones
+- La app ya no se congela al cancelar o pegar un enlace durante una descarga.
+- Los videos sin título se guardan como Download, Download (1), Download (2)…
+- Cambiar la velocidad ya no corta mal el video.
+- AV1 funciona sin tarjeta gráfica y la detección de NVIDIA es correcta.
+- Cada actualización se verifica con SHA-256 antes de instalarse.
+
+## Versiones anteriores
+
+Están en [Descargas](https://github.com/ieonDelta/DWCAT/releases).
