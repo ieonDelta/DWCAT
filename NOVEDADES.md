@@ -2,6 +2,15 @@
 
 DWCAT avisa sola cuando hay una versión nueva. También puedes bajarla desde [Descargas](https://github.com/ieonDelta/DWCAT/releases).
 
+## v1.7.4 · 2026-12-31
+
+### Menos trabajo para el disco
+- **Abrir la app:** `DWCAT.exe` ya no copia todo su contenido al disco cada vez que lo abres.
+- **Actualizar:** se escribe mucho menos en el disco, porque los archivos se mueven en vez de copiarse otra vez.
+- **Nada queda trabajando de fondo:** si la app se cierra de golpe o por una actualización, sus procesos de video se cierran con ella.
+- **Copias ligeras:** ceden el disco a los demás programas.
+- **Limpieza:** se borran solas las carpetas temporales que quedaron de cierres inesperados.
+
 ## v1.7.3 · 2026-12-31
 
 ### Más ligera en equipos modestos
