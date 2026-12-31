@@ -19,10 +19,10 @@ Si una publicación tiene varias fotos, puedes marcar cuáles quieres. Algunos s
 
 ## Convertir
 
-1. Elige el formato en **Convertir a**, por ejemplo MP3.
-2. Arrastra los archivos o carpetas a la ventana.
+1. Arrastra los archivos o carpetas a la ventana.
+2. Elige el formato, por ejemplo MP3, y pulsa **Convertir**. Con **Solo agregar a la lista** quedan en espera.
 
-Con **Convertir al soltar** encendido, empieza solo. Los archivos originales no se tocan.
+Con **Convertir sin preguntar** encendido, usa siempre el formato de **Convertir a**. Los archivos originales no se tocan.
 
 ## Editor
 
@@ -37,14 +37,20 @@ Con **Convertir al soltar** encendido, empieza solo. Los archivos originales no 
 
 ### Línea de tiempo
 
-- **Mover:** arrastra un clip. Los clips chocan entre sí y no se pisan.
-- **Acortar:** tira de sus bordes.
+- **Mover:** arrastra un clip. Los clips no se pisan: si lo sueltas sobre otro, se pone antes o después.
+- **Cambiar cuánto dura:** tira de sus bordes, o escribe los segundos en **Duración**.
+- **Dividir:** corta lo que tengas elegido. Con Mayús + S corta todas las pistas.
+- **Zoom:** Ctrl y la rueda del ratón, hasta ver cada cuadro.
+- **Reproducir una parte:** haz clic en un clip y pulsa Reproducir. Con Esc vuelve a ser todo el video.
+- **Elegir una pista entera:** haz clic en su nombre. Con Ctrl sumas otra.
+- **Candado:** evita que una pista se mueva, se corte o se borre.
+- **Otra pista de audio:** suelta el sonido debajo de la última pista.
 - **Más opciones:** clic derecho sobre el clip.
 - **Orden de las pistas:** lo que está más arriba se ve encima. Arrastra una pista por su nombre para cambiarla de lugar.
 
 ### Sobre el reproductor
 
-- Haz clic en un texto o una imagen para elegirlo, arrástralo para moverlo y tira de las esquinas para cambiar su tamaño.
+- Haz clic en un texto o una imagen para elegirlo, arrástralo para moverlo y tira de las esquinas para cambiar su tamaño. Con el **círculo ámbar** lo giras.
 - Para recortar, pulsa **Recortar en el reproductor**, mueve los bordes y confirma con **Enter**.
 - Puedes verlo en pantalla completa o en una ventana aparte para una segunda pantalla.
 
@@ -61,6 +67,78 @@ Cambia lo que tengas elegido. Si no eliges nada, los cambios se aplican a todo e
 | Autotune | Afina una voz cantada |
 | Animación | Cómo entra, se mueve y sale |
 | Fundidos y transición | Suaviza el comienzo, el final y el paso entre clips |
+
+### Fotogramas clave
+
+1. Elige una imagen, un video o un texto y lleva la línea blanca a donde empieza el movimiento.
+2. Pulsa **Agregar aquí** en la sección Fotogramas clave, o la tecla K.
+3. Mueve la línea blanca a otro momento y cambia posición, tamaño, giro u opacidad.
+
+La imagen se anima sola entre un punto y otro.
+
+### Animador
+Sirve para mover imágenes y textos, y para animar tus propios dibujos. Aparece abajo al pulsar **Animar**.
+
+**Mover una imagen**
+1. Elige la imagen y pulsa **Animar**.
+2. Lleva la línea blanca a otro momento y arrastra la imagen en el reproductor. Repite las veces que quieras.
+3. En el reproductor se ve el camino. Arrastra un rombo para mover ese punto, o un círculo para curvar la línea. Con clic derecho en el círculo vuelve a ser recta.
+
+También puedes pulsar **Dibujar camino** y trazar el recorrido con el ratón.
+
+**Animar varios dibujos**
+1. Suelta los dibujos sobre el Animador, o pulsa **Dibujos**. Se ordenan por el número de su nombre.
+2. En el inspector eliges cuántos cuadros dura cada uno, su orden y los cuadros por segundo.
+3. Estira el clip en la línea de tiempo para que se repitan. Con **Animar**, además, se mueven por la pantalla.
+
+**Inspector, a la izquierda:** posición, ángulo, tamaño, opacidad, vueltas y cómo se pasa al siguiente fotograma clave.
+
+**Ritmo a medida**
+1. Pon la línea blanca entre dos fotogramas clave y elige **A medida** en **Paso al siguiente**.
+2. Arrastra los dos puntos celestes de la gráfica: cuanto más empinada la línea, más rápido va en ese momento.
+3. Si la línea se pasa de arriba, la imagen llega de más y vuelve, como un resorte.
+
+**Varias a la vez:** elígelas en la lista con Ctrl y clic. Se mueven juntas.
+
+**Papel cebolla:** transparenta el dibujo o la posición de antes. No sale en el video.
+
+**Girar desde un punto**
+1. Elige la imagen y, en el inspector, pulsa **Colocar** junto a **Punto de giro**.
+2. Haz clic en el lugar desde donde debe girar, por ejemplo el hombro. Después puedes arrastrar esa marca.
+
+**Unir piezas de un personaje**
+1. Pon cada pieza en su propia pista: cuerpo, cabeza y brazos.
+2. Elige un brazo y, en **Unida a**, elige el cuerpo. También está con clic derecho en el clip.
+3. Mueve, gira o agranda el cuerpo: el brazo lo sigue, y puede moverse además por su cuenta.
+
+En una pieza unida, el inspector muestra su propio movimiento, sin contar el del cuerpo. Las piezas no copian la opacidad ni las animaciones de entrada y salida del cuerpo.
+
+### Volumen que sube y baja
+1. Elige un clip de sonido. Encima aparece una línea.
+2. Haz doble clic en la línea para poner un punto, o usa **Punto de volumen aquí** en la pestaña Clip.
+3. Pon otro punto y arrástralo: hacia arriba suena más fuerte, hacia abajo suena menos. Con clic derecho lo quitas.
+
+### Marcadores
+Pulsa **M** para dejar una señal en la línea blanca, también mientras suena. Los clips se pegan a los marcadores. Un clic te lleva ahí, arrastrándolo lo mueves y con doble clic le pones nombre. Con clic derecho arriba, en los segundos, puedes cortar el video en cada marcador.
+
+### Copiar efectos a otros clips
+1. Elige el clip que ya quedó bien y pulsa **Ctrl+C**.
+2. Elige los demás y pulsa **Ctrl+Mayús+V**.
+3. Marca qué quieres pegar: color, recorte, volumen, animación y más.
+
+### Máscaras: mostrar o tapar una zona
+1. Elige el video o la imagen y, en **Clip → Máscara**, elige **Elipse** o **Rectángulo**.
+2. Sobre el reproductor, arrástrala para moverla y tira de sus esquinas para cambiar el tamaño. Pulsa **Enter** al terminar.
+3. En **Qué hace** eliges: mostrar solo lo de adentro, quitarlo, desenfocarlo o pixelarlo.
+
+**Tapar algo que se mueve:** colócala al comienzo y enciende **Seguir un movimiento**. Avanza el video y vuelve a colocarla; repite cuando se salga de lugar. Va en línea recta de un punto al otro, así que en movimientos bruscos necesita más puntos.
+
+Para ocultar una cara, revisa el video completo antes de publicarlo y usa una **Fuerza** alta.
+
+### Subtítulos
+- **Abrir:** arrastra un archivo `.srt` o `.vtt` al editor, o usa **Pista → Abrir subtítulos**. Quedan en su propia pista, como textos que puedes mover y corregir.
+- **Cambiar el estilo de todos:** haz clic en el nombre de la pista y elige un estilo en **Clip**.
+- **Guardar:** **Pista → Guardar los textos como subtítulos**. Sirve también para los textos que escribiste tú.
 
 ### Quitar el fondo verde
 
@@ -91,14 +169,22 @@ Abre el **candado** y arrastra cada sección por su barra. Al cerrarlo no se mue
 | Tecla | Acción |
 |---|---|
 | Espacio | Reproducir o pausar |
-| S | Dividir |
+| S / Mayús+S | Dividir lo elegido / todas las pistas |
+| K o F6 | Poner o quitar un fotograma clave |
+| F5 / Mayús + F5 | El dibujo dura un cuadro más / menos |
+| M | Poner un marcador |
+| Ctrl+← / Ctrl+→ | Marcador anterior o siguiente |
+| N | Encender o apagar el imán |
+| Esc | No elegir nada |
 | Supr | Eliminar |
 | H | Ocultar o mostrar |
 | F | Pantalla completa |
 | ← → | Un cuadro atrás o adelante |
+| Mayús+← / Mayús+→ | Un segundo atrás o adelante |
 | Inicio / Fin | Ir al comienzo o al final |
 | Ctrl+Z / Ctrl+Y | Deshacer o rehacer |
 | Ctrl+X / Ctrl+C / Ctrl+V | Cortar, copiar o pegar |
+| Ctrl+Mayús+V | Pegar solo los efectos |
 | Ctrl+D | Duplicar |
 | Ctrl+A | Elegir todo |
 | Ctrl+S | Guardar proyecto |
@@ -121,6 +207,11 @@ Si aparece **Sin sesión**, inicia sesión en el sitio y vuelve a exportar el ar
 ### Proxy
 
 Úsalo solo si un sitio está bloqueado en tu país.
+
+### Vista ligera de los videos pesados
+Los videos 2K y 4K pueden trabarse al editar. DWCAT prepara en segundo plano una copia pequeña y la usa solo en el reproductor, que muestra **Ligera** cuando está lista. El video exportado sale siempre del original.
+
+Las copias se borran solas cuando ocupan demasiado. También puedes borrarlas o apagar la función aquí.
 
 ### Explicaciones
 

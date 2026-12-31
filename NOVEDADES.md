@@ -2,6 +2,57 @@
 
 DWCAT avisa sola cuando hay una versión nueva. También puedes bajarla desde [Descargas](https://github.com/ieonDelta/DWCAT/releases).
 
+## v1.7.0 · 2026-12-31
+
+### Máscaras y subtítulos
+- **Máscaras:** marca una zona con un óvalo o un rectángulo para mostrar solo esa parte, quitarla, desenfocarla o pixelarla. Puede seguir algo que se mueve.
+- **Subtítulos:** abre archivos `.srt` y `.vtt`, cámbiales el estilo a todos juntos y guarda tus textos como `.srt`.
+
+### Videos 2K y 4K
+- **Vista ligera:** el editor prepara una copia pequeña para que no se trabe. Al exportar siempre usa el original. Se puede apagar en Ajustes.
+
+### Al arrastrar
+- **Pregunta antes de convertir:** al soltar archivos eliges el formato, o solo los agregas a la lista. Si prefieres lo de antes, enciende **Convertir sin preguntar**.
+- **Enlaces:** al arrastrar un enlace del navegador, se agrega en Descargar y ya no salta al convertidor.
+- **Accesos directos:** ahora se reconocen, igual que más formatos de audio y las carpetas que moviste a otro disco.
+
+### Línea de tiempo
+- **Ordena los clips:** suelta un clip sobre otro para ponerlo antes o después.
+- **Dividir** corta solo lo que elegiste. Con Mayús + S corta todas las pistas.
+- **Zoom** con Ctrl y la rueda del ratón, hasta ver cada cuadro, y barras para desplazarte.
+- **Candado por pista**, para que no se mueva ni se corte.
+- **Clic en el nombre de una pista** para elegir todo lo que tiene.
+- **Varias pistas de audio:** suelta el sonido debajo de la última para crear otra.
+- **Imán** que se puede apagar.
+
+### Imagen y animación
+- **Gira con el ratón** desde el círculo ámbar del reproductor.
+- **Fotogramas clave:** anima posición, tamaño, giro y opacidad.
+- **Duración libre:** desde un solo cuadro. Los fundidos y las transiciones también pueden durar lo que quieras.
+- **Reproducir** muestra solo el clip en el que hiciste clic, o todo el video si no elegiste ninguno.
+
+### Animador
+- **Botón Animar:** elige una imagen o un texto, ve a otro momento y arrástralo. Se guarda solo.
+- **Camino a la vista** sobre el reproductor: arrastra sus puntos, cúrvalo o dibújalo a mano.
+- **Paso entre cuadros:** parejo, suave, arrancando lento, frenando o de un salto, y con vueltas completas.
+- **Ritmo a medida:** dibuja en una gráfica cuándo va rápido y cuándo lento.
+- **Dibujos en fila**, como un cuaderno animado, con la duración de cada uno y papel cebolla para ver el anterior.
+- **Lista de imágenes** para elegir una o varias y moverlas juntas, y cuadros por segundo a tu gusto.
+- **Punto de giro:** elige desde dónde gira la imagen, como el hombro de un brazo.
+- **Piezas unidas:** une la cabeza y los brazos al cuerpo, y se mueven con él.
+
+### Sonido, efectos y marcadores
+- **Volumen en el tiempo:** pon puntos sobre el clip de sonido y arrástralos para que suba o baje donde quieras.
+- **Copiar efectos:** copia un clip y pega solo sus efectos en otros. Tú eliges cuáles.
+- **Marcadores** con la tecla M, también mientras suena, para cortar al ritmo de la música.
+
+### Aspecto
+- **Avisos y preguntas** con el logo y el diseño de DWCAT, igual que los menús de clic derecho y la ventana para elegir colores.
+
+### Correcciones
+- Mover un clip corto podía recortarlo sin querer.
+- La flecha de la línea blanca no se podía agarrar al comienzo del video.
+
 ## v1.6.2 · 2026-12-30
 
 ### Cambios
