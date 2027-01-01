@@ -2,6 +2,13 @@
 
 DWCAT avisa sola cuando hay una versión nueva. También puedes bajarla desde [Descargas](https://github.com/ieonDelta/DWCAT/releases).
 
+## v1.7.5 · 2027-01-01
+
+### Reproducir y mover con menos esfuerzo
+- **Mover la ventana mientras reproduces:** el sonido sigue, la imagen espera y deja de gastar procesador. Al soltar, retoma donde va el sonido.
+- **Sin consolas de más:** ya no aparecen los "Host de ventana de consola" junto a DWCAT en el Administrador de tareas.
+- **Reproductor:** repinta menos la línea de tiempo y el reloj al reproducir.
+
 ## v1.7.4 · 2026-12-31
 
 ### Menos trabajo para el disco
