@@ -2,6 +2,13 @@
 
 DWCAT avisa sola cuando hay una versión nueva. También puedes bajarla desde [Descargas](https://github.com/ieonDelta/DWCAT/releases).
 
+## v1.7.7 · 2027-01-02
+
+### La app descansa mientras la mueves
+- **Mover la ventana:** ahora se mueve solo las veces que la pantalla puede mostrar, y menos si el equipo va justo. Antes lo intentaba con cada aviso del ratón y los pasos se acumulaban.
+- **En reposo:** mientras la arrastras se detienen la vista previa, las copias ligeras y la exportación. Siguen solas al soltarla, y el sonido no se corta.
+- **Congelar la imagen:** la foto que se ve al mover se toma más rápido, con menos tirón al empezar.
+
 ## v1.7.6 · 2027-01-02
 
 ### DWCAT ahora es un programa instalado
