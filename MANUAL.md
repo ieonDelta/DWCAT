@@ -226,6 +226,14 @@ Puedes apagar los avisos que aparecen al pasar el ratón.
 
 Muestra los proyectos de otras personas que usa DWCAT y las condiciones de cada uno. También están en [Licencias de terceros](LICENCIAS.md).
 
+## Instalar y desinstalar
+
+- **Instalar:** abre `DWCAT.exe`, revisa la carpeta y pulsa **Instalar**. Con **Cambiar** eliges otra carpeta u otro disco. Siempre se crea una carpeta DWCAT propia, para no mezclarse con tus archivos.
+- **Abrir:** usa el acceso directo del Escritorio o del menú Inicio, que abre más rápido. El archivo descargado ya lo puedes borrar.
+- **Cambiar de carpeta después:** desinstala y vuelve a instalar. Tus ajustes se conservan.
+- **Si borras un acceso directo**, DWCAT no lo vuelve a crear.
+- **Desinstalar:** cierra DWCAT y ve a **Configuración → Aplicaciones** de Windows. Tus videos, proyectos, ajustes y cookies se conservan.
+
 ## Si algo falla
 
 - **Una descarga da error:** abre **Detalles**, abajo, para ver el motivo.

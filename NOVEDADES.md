@@ -2,6 +2,21 @@
 
 DWCAT avisa sola cuando hay una versión nueva. También puedes bajarla desde [Descargas](https://github.com/ieonDelta/DWCAT/releases).
 
+## v1.7.6 · 2027-01-02
+
+### DWCAT ahora es un programa instalado
+- **Instalador propio:** muestra dónde se va a instalar, cuánto ocupa y cuánto espacio libre hay. Puedes cambiar la carpeta o el disco antes de empezar.
+- **Accesos directos:** eliges si los quieres en el Escritorio y en el menú Inicio. Ábrelo desde ahí: va directo a la app, sin pasar por el paquete completo.
+- **Desinstalar:** DWCAT aparece en **Configuración → Aplicaciones** de Windows. Al quitarlo, tus videos, proyectos, ajustes y cookies se conservan.
+- **Actualizaciones:** se instalan en la carpeta que elegiste, con el avance a la vista.
+- **Menos espacio:** ya no se guarda una segunda copia del paquete en tu equipo. Si vienes de una versión anterior, se libera con la próxima actualización.
+- Las actualizaciones siguen siendo automáticas y no hacen falta permisos de administrador. Después de actualizar, puedes borrar los `DWCAT.exe` que tengas en Descargas.
+
+### Editor más liviano
+- **Línea de tiempo:** al desplazarte se aprovechan las miniaturas y ondas ya dibujadas, en vez de crearlas de nuevo en cada paso.
+- **Girar y estirar imágenes:** ya no se vuelve a leer el archivo del disco en cada movimiento.
+- **Línea blanca:** si sigue en el mismo fotograma, no se vuelve a pedir la imagen.
+
 ## v1.7.5 · 2027-01-01
 
 ### Reproducir y mover con menos esfuerzo

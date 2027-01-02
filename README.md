@@ -24,12 +24,15 @@ Descarga, convierte y edita videos en Windows, todo desde una sola aplicación g
 
 ## Instalación
 
-Necesitas Windows de 64 bits. No hay que instalar nada más.
+Necesitas Windows de 64 bits. No hacen falta permisos de administrador ni otros programas.
 
-1. Descarga [`DWCAT.exe`](https://github.com/ieonDelta/DWCAT/releases/latest/download/DWCAT.exe) y ábrelo.
+1. Descarga [`DWCAT.exe`](https://github.com/ieonDelta/DWCAT/releases/latest/download/DWCAT.exe) y ábrelo. Elige la carpeta, o deja la que propone, y pulsa **Instalar**.
 2. Si Windows muestra una pantalla azul, haz clic en **Más información** y luego en **Ejecutar de todos modos**.
+3. Desde entonces, ábrelo con el acceso directo. Ya puedes borrar el archivo que descargaste.
 
 Ese aviso aparece porque la aplicación no tiene un certificado digital de pago. Descárgala siempre desde esta página.
+
+Para quitarlo, entra en **Configuración → Aplicaciones** de Windows, busca DWCAT y elige **Desinstalar**. Tus videos, proyectos, ajustes y cookies no se borran.
 
 ## Actualizaciones
 
